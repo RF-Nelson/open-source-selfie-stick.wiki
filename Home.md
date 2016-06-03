@@ -1,0 +1,1 @@
+To learn more about how this Open Source Selfie Stick was made, check out the [tutorial](https://gist.github.com/RF-Nelson/8a3e6319b0607cf6b181ae4ee00f6c4c) I created which details the process of using the Multipeer Connectivity Framework to transfer data between two devices.
